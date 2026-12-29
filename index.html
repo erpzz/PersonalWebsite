@@ -25,7 +25,7 @@
             <section class="section" id="about">
                 <h2>About Me</h2>
                 <p>
-                    I’m in my last semester of college, eager to expand my early career experiences. I’ve dabbled in AI-driven projects and automation scripts, and I currently hold AZ-900 and SC-900 certifications as I continue exploring cloud technologies and cybersecurity. My focus is on building practical software projects while strengthening fundamental skills.
+                    I’m an end user support manager and Microsoft 365 administrator on Long Island, NY, with a B.S. in Computer Programming and Information Systems. I help people directly, then build the automation behind the work: user onboarding and offboarding, an IT ticketing platform, and device setup. I hold the AZ-900 and SC-900 certifications and I’m studying for SC-300 and MD-102.
                 </p>
             </section>
 
@@ -33,12 +33,14 @@
             <section class="section" id="skills">
                 <h2>Key Skills</h2>
                 <ul class="skills-list">
+                    <li>Microsoft 365 & Entra ID</li>
+                    <li>Intune & Autopilot</li>
                     <li>Software Development</li>
                     <li>Azure</li>
                     <li>Cybersecurity</li>
                     <li>Python</li>
                     <li>PowerShell Automation</li>
-                    <li>AI & Local LLM's</li>
+                    <li>AI & Local LLMs</li>
                     <li>Programming & Development</li>
                     <li>Chatbot Development</li>
                     <li>Databases (SQL & NoSQL)</li>
@@ -56,8 +58,7 @@
                                 <h5 class="card-title">OmniBot</h5>
                                 <p class="card-text">An AI-driven chatbot that responds to real-time Kick stream chats, showcasing API integration and automation.</p>
                                 <div v-if="expandedProject === 'omnibot'" class="project-details">
-                                    <p>This is my Kick Chatbot project. It’s a bot that connects to Kick stream chats via websockets, reads messages in real-time, and responds using AI (local LLM) by interacting with Kick's API. I should be clear, this project was done without attaining an API key from Kick. For this reason, I had to write the API connection functionality from scratch based on research I conducted.</p>
-                                    <a href="https://github.com/erpzz/OmniBot" target="_blank" rel="noopener" class="btn btn-primary">View OmniBot on GitHub</a>
+                                    <p>This is my Kick Chatbot project. It’s a bot that connects to Kick stream chats via websockets, reads messages in real-time, and responds using AI (local LLM) by interacting with Kick's API. I should be clear, this project was done without an API key from Kick. For this reason, I had to write the API connection functionality from scratch based on research I conducted.</p>
                                 </div>
                             </div>
                         </div>
@@ -84,32 +85,18 @@
             <section class="section" id="highlights">
                 <h2>Career Highlights</h2>
                 <p>
-                    Despite being early in my journey, I’ve had the chance to develop AI-driven chatbots, integrate local LLMs, and automate tasks with Python and PowerShell. My project <strong>ThoughtScribe</strong> even earned an award at Nosu's AI Hackathon (<a href="https://devpost.com/software/thoughtscribe" target="_blank" rel="noopener">See on Devpost</a>), which was an exciting milestone.
+                    I’ve built AI-driven chatbots, integrated local LLMs, and automated tasks with Python and PowerShell. My project <strong>ThoughtScribe</strong> even earned an award at Nosu's AI Hackathon (<a href="https://devpost.com/software/thoughtscribe" target="_blank" rel="noopener">See on Devpost</a>), which was an exciting milestone.
                 </p>
                 <p>
-                    Beyond my software ventures, I helped transition my current organization from an MSP to an internal IT department, deploying RMM/EDR solutions, implementing MFA, and managing Entra ID and Intune. This hands-on experience has solidified my foundation in both technical and organizational skills.
+                    At an earlier job, I helped move IT from an outside MSP to an internal department, deploying RMM and EDR tools, rolling out MFA, and managing Entra ID and Intune.
                 </p>
-            </section>
             </section>
 
             <!-- Contact -->
             <section class="section" id="contact">
                 <h2>Contact Me</h2>
-                <form class="contact-form" @submit.prevent="submitForm">
-                    <div class="mb-3">
-                        <label for="name" class="form-label">Name</label>
-                        <input type="text" id="name" class="form-control" v-model="form.name" required />
-                    </div>
-                    <div class="mb-3">
-                        <label for="email" class="form-label">Email</label>
-                        <input type="email" id="email" class="form-control" v-model="form.email" required />
-                    </div>
-                    <div class="mb-3">
-                        <label for="message" class="form-label">Message</label>
-                        <textarea id="message" class="form-control" v-model="form.message" rows="5" required></textarea>
-                    </div>
-                    <button type="submit" class="btn btn-primary">Send</button>
-                </form>
+                <p>Email is the best way to reach me.</p>
+                <a href="mailto:eneftpaiz@gmail.com" class="btn btn-primary">Email me</a>
             </section>
         </main>
 
