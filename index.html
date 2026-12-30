@@ -51,18 +51,6 @@
             <section class="section" id="projects">
                 <h2>Projects</h2>
                 <div class="row">
-                    <!-- OmniBot -->
-                    <div class="col-md-4">
-                        <div class="card" @click="toggleDetails('omnibot')">
-                            <div class="card-body">
-                                <h5 class="card-title">OmniBot</h5>
-                                <p class="card-text">An AI-driven chatbot that responds to real-time Kick stream chats, showcasing API integration and automation.</p>
-                                <div v-if="expandedProject === 'omnibot'" class="project-details">
-                                    <p>This is my Kick Chatbot project. It’s a bot that connects to Kick stream chats via websockets, reads messages in real-time, and responds using AI (local LLM) by interacting with Kick's API. I should be clear, this project was done without an API key from Kick. For this reason, I had to write the API connection functionality from scratch based on research I conducted.</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
                     <!-- ThoughtScribe -->
                     <div class="col-md-4">
                         <div class="card" @click="toggleDetails('thoughtscribe')">
@@ -85,7 +73,7 @@
             <section class="section" id="highlights">
                 <h2>Career Highlights</h2>
                 <p>
-                    I’ve built AI-driven chatbots, integrated local LLMs, and automated tasks with Python and PowerShell. My project <strong>ThoughtScribe</strong> earned a beginner-track award at the Nosu AI Hackathon (<a href="https://devpost.com/software/thoughtscribe" target="_blank" rel="noopener">See on Devpost</a>), which was an exciting milestone.
+                    I’ve integrated local LLMs and automated tasks with Python and PowerShell. My project <strong>ThoughtScribe</strong> earned a beginner-track award at the Nosu AI Hackathon (<a href="https://devpost.com/software/thoughtscribe" target="_blank" rel="noopener">See on Devpost</a>), which was an exciting milestone.
                 </p>
                 <p>
                     At an earlier job, I helped move IT from an outside MSP to an internal department, deploying RMM and EDR tools, rolling out MFA, and managing Entra ID and Intune.
